@@ -1,0 +1,8 @@
+EFI/OC/config.plist
+EFI/BOOT/
+EFI/OC/OpenCore.efi
+EFI/OC/Drivers/OpenRuntime.efi
+EFI/OC/Kexts/*
+!EFI/OC/Kexts/USBMap.kext/
+__pycache__/
+.DS_Store
